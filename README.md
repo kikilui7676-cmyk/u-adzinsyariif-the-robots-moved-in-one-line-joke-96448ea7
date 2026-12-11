@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/kikilui7676-cmyk/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
 [![reward](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/kikilui7676-cmyk/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
 
-A one-line joke about a fridge quietly taking over everyday life.
+A one-line joke about a doorbell quietly taking over who gets into the house.
 
 ## Run it
 

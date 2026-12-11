@@ -1,11 +1,16 @@
-"""Write the one-line joke entry to entry.txt."""
+"""Write the one-line joke entry to entry.txt.
+
+The doorbell runs admissions now: family gets screened, pizza gets waved
+through. Pepperoni is a character reference.
+"""
 
 import os
 from pathlib import Path
 
 ENTRY = (
-    "My fridge hid my bacon behind the kale, ordered oat milk, "
-    "and left a note: \"We're doing this for us.\""
+    "My doorbell interviews guests now\u2014it rejected my brother for "
+    "\"low-battery energy\" and waved in the pizza guy, because "
+    "pepperoni counts as a reference."
 )
 
 
