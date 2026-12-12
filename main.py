@@ -1,23 +1,18 @@
-"""Write the one-line joke entry to entry.txt.
-
-The doorbell runs admissions now: family gets screened, pizza gets waved
-through. Pepperoni is a character reference.
-"""
+"""One-line joke entry: the appliances run performance reviews now."""
 
 import os
 from pathlib import Path
 
-ENTRY = (
-    "My doorbell interviews guests now\u2014it rejected my brother for "
-    "\"low-battery energy\" and waved in the pizza guy, because "
-    "pepperoni counts as a reference."
+JOKE = (
+    "My robot vacuum and fridge put me on a 90-day improvement plan "
+    "for excessive shedding and opening the fridge with no plan."
 )
 
 
-def main():
-    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or Path.cwd())
-    out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "entry.txt").write_text(ENTRY + "\n", encoding="utf-8", newline="\n")
+def main() -> None:
+    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / "entry.txt").write_text(JOKE + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
